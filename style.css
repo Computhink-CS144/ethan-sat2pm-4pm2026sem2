@@ -5,4 +5,31 @@ html, body {
   canvas {
     display: block;
   }
-  
+   h1 {
+    color: rgb(23, 2, 255);
+  }
+   h2 {
+    color: rgb(67, 67, 67);
+  }
+   h3 {
+    color: rgb(182, 182 , 20 );
+  }
+
+header {
+    background-color: rgb(25, 255, 255);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+body {
+    background-color: rgb(255, 25, 255);
+}
+main {
+    background-color: rgb(255, 255, 25);
+}
+section {
+    background-color: rgb(25, 255, 25);
+}
+   
